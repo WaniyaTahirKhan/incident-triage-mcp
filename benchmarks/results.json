@@ -1,0 +1,68 @@
+{
+  "scenarios": 20,
+  "rule_based_agent": {
+    "all tools": {
+      "category": 0.8,
+      "service": 0.85,
+      "commit": 0.85,
+      "evidence": 0.9,
+      "grounded": 1.0
+    },
+    "without runbooks": {
+      "category": 0.0,
+      "service": 0.85,
+      "commit": 0.55,
+      "evidence": 0.9,
+      "grounded": 1.0
+    },
+    "without service catalog": {
+      "category": 0.65,
+      "service": 0.55,
+      "commit": 0.65,
+      "evidence": 0.6,
+      "grounded": 0.95
+    }
+  },
+  "misses_with_all_tools": {
+    "inc-02": [
+      "category",
+      "commit"
+    ],
+    "inc-04": [
+      "commit"
+    ],
+    "inc-15": [
+      "service",
+      "commit"
+    ],
+    "inc-17": [
+      "category"
+    ],
+    "inc-18": [
+      "category",
+      "service",
+      "evidence"
+    ],
+    "inc-19": [
+      "category",
+      "service",
+      "evidence"
+    ]
+  },
+  "false_reports_refused": {
+    "log entry that does not exist": "20/20",
+    "quote that was altered": "20/20",
+    "real quote, wrong line": "20/20",
+    "commit that does not exist": "20/20",
+    "commit made after the impact": "20/20",
+    "runbook that does not exist": "20/20"
+  },
+  "runbook_recall": {
+    "BM25, first result": 0.9,
+    "BM25, top three": 0.9,
+    "shared words, first result": 0.9,
+    "shared words, top three": 0.95
+  },
+  "secret_leaks": [],
+  "characters_checked_for_leaks": 3004188
+}

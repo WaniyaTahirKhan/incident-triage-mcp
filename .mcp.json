@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "incident-triage": {
+      "command": ".venv/bin/incident-triage-mcp",
+      "args": [
+        "--logs", ".worlds/inc-01/logs",
+        "--repo", ".worlds/inc-01/repo",
+        "--runbooks", "benchmarks/runbooks",
+        "--catalog", ".worlds/inc-01/catalog.db"
+      ]
+    }
+  }
+}
